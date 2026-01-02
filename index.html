@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kuis Sistem Saraf & Telinga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+  <h1>Kuis Sistem Saraf & Telinga</h1>
+
+  <input type="text" id="username" placeholder="Masukkan Nama Peserta" class="username">
+
+  <div id="score">Skor: 0</div>
+  <div id="timer">Waktu: 30</div>
+
+  <div id="question"></div>
+  <div id="answers"></div>
+
+  <button id="nextBtn" disabled>Soal Berikutnya</button>
+  <button onclick="showAllResults()">Lihat Data Peserta</button>
+
+  <p class="creator">
+    © <span id="year"></span> — Dibuat oleh <b>Yoram Umbu</b>
+  </p>
+</div>
+
+<div id="result" class="hidden"></div>
+<div id="allResults" class="hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
